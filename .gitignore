@@ -1,0 +1,16 @@
+# Wallet - JANGAN push private keys ke GitHub
+wallet/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# Environment
+.env
+*.log
